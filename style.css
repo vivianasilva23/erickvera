@@ -1,0 +1,106 @@
+.contenedor1{ 
+    background-color: rgb(146, 26, 62);
+    width:1024px;
+    height: auto;
+    margin:0 auto ;
+}
+.titulo{
+    background-color: rgb(132, 165, 42);
+    width:1000px;
+    height:200px; ;
+    margin:0 auto 20px;
+}
+.menu{
+    background-color: rgb(187, 20, 20);
+    width:1000px;
+    height:50px;
+    margin:0 auto 20px;
+}
+.lista{
+    list-style:none;
+    margin:0;
+    padding:0;
+    justify-content: center;
+    display: flex;
+
+}
+.lista li {
+    margin:0px;
+}
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+    color: rgb(206, 255, 127);
+    text-decoration: none;
+
+}
+.lista li a:hover{
+    background-color: blueviolet;
+    color: rgb(153, 0, 255);
+}
+.lista li a:active{
+    background-color: darkgreen;
+    color: rgb(210, 30, 150);
+}
+.bienvenido{
+    background-color: rgb(255, 17, 0);
+    width:400px;
+    height: auto;
+    float: left;
+    margin-left:13px ;
+}
+.informacion{
+    background-color: aquamarine;
+    width:580px ;
+    float: right;
+    margin-right:13px ;
+
+    
+}
+.pie{
+    background-color: rgb(30, 138, 210);
+    width:1000px;
+    height:75px;
+    clear: both;
+    margin:0 auto ;
+    
+}/*
+.img{
+    width: 900px;
+    height: 400px;
+    object-fit: fill;
+}*/
+.susti{
+    width: 200px;
+    height: 200px;
+    object-fit: fills;
+
+    }/*
+    .gastronomia.html{
+         background-color: rgb(110, 146, 26);
+    width:1024px;
+    height: auto;
+    margin:0 auto ;  
+
+
+    }
+    .Cultura.html{ 
+    background-color: rgb(146, 26, 62);
+    width:1024px;
+    height: auto;
+    margin:0 auto ;
+}
+.turismo.html{ 
+    background-color: rgb(146, 26, 62);
+    width:1024px;
+    height: auto;
+    margin:0 auto ;
+}*/
+.informacion1{
+    background-color: aquamarine;
+    width:1000px ;
+    float: right;
+    margin-right:13px ;
+
+    
+}
